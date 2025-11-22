@@ -1,0 +1,42 @@
+nav{ background-color: #fcd751;
+   display: flex;
+
+    font-size: larger;
+    position: sticky;
+    top: 0px;
+    overflow: hidden;
+    
+}
+
+body{margin: 0;
+    padding: 0 0 50;
+   
+
+}
+
+nav ul{list-style-type: none;
+    padding: 0px;
+display: flex;
+justify-content:center;
+padding-left: 500px;
+}
+
+
+nav ul li {padding: 10px;
+    float: left;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    
+}
+
+li:hover{ color:skyblue;
+cursor: pointer;}
+
+.logo{width: 250px;
+    height: auto;
+    transition: width 0.3s ease-in-out;
+padding-left: 270px;
+display: flex;
+
+}

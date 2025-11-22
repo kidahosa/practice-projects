@@ -1,0 +1,164 @@
+nav{ background-color: #fcd751;
+   display: flex;
+
+    font-size: larger;
+    position: sticky;
+    top: 0px;
+    overflow: hidden;
+    
+}
+
+body{margin: 0;
+    padding: 0 0 50;
+   
+
+}
+
+nav ul{list-style-type: none;
+    padding: 0px;
+display: flex;
+justify-content:center;
+padding-left: 500px;
+}
+
+
+nav ul li {padding: 10px;
+    float: left;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    
+}
+
+li:hover{ color:skyblue;
+cursor: pointer;}
+
+.logo{width: 250px;
+    height: auto;
+    transition: width 0.3s ease-in-out;
+padding-left: 270px;
+display: flex;
+
+}
+
+
+.section{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    margin: 0px 15%;
+    padding: 80px 0px 128px;
+    
+   }
+
+   .section1 {
+    background-color: #fcd751;
+    margin: 0px 0;
+  
+}
+
+h4{background-color:#2c224d;
+color: white;
+width: 180px;
+height: 10px;
+position: relative;
+padding: 10px;
+padding-bottom: 15px;
+}
+
+.caplock{ font-size: 90px;
+    color: #2d2d4d;
+    margin: 0;
+
+}
+
+h3{
+    color: #1fa5e6;
+}
+
+.section2{
+    background-color: #bce3f5;
+  
+    
+   }
+
+   .section2-grid{
+    display: grid;
+    margin: 0px 15%;
+    padding: 80px 0px 128px;
+
+   }
+
+   .oa{
+    font-size: 25px;
+   }
+
+   .section2b{
+    background-color: #bce3f5;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   flex-wrap: wrap;
+   
+    
+    
+   
+    /* padding: 80px 0px 128px; */
+   }
+
+   .collab{
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    align-items: center;
+    margin:auto;
+    
+  
+    
+}
+
+.rd2{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.small{
+    width: 80px;
+    margin: 0 0 5px
+
+
+}
+
+footer{
+    background-color:#2d2c4c;
+}
+
+.section7{
+        padding: 50px 0 50px;
+    display:flex;
+    flex-direction: row;
+
+}
+
+.section7-grid{
+    display: flex;
+    flex-direction: row;
+     margin: 0 15%;
+    gap: 3vw;
+}
+
+.blogo{
+    height: 35px;
+    width: 35px;
+}
+
+.yellow{
+    color: #fcd750;
+    list-style-type: none;
+    
+}
+
+.white{
+    color: white;
+    list-style-type: none;
+}

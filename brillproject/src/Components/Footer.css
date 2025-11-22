@@ -1,0 +1,33 @@
+footer{
+    background-color:#2d2c4c;
+}
+
+.section7{
+        padding: 50px 0 50px;
+    display:flex;
+    flex-direction: row;
+
+}
+
+.section7-grid{
+    display: flex;
+    flex-direction: row;
+     margin: 0 15%;
+    gap: 3vw;
+}
+
+.blogo{
+    height: 35px;
+    width: 35px;
+}
+
+.yellow{
+    color: #fcd750;
+    list-style-type: none;
+    
+}
+
+.white{
+    color: white;
+    list-style-type: none;
+}
